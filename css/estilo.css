@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Bebas+Neue&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.navbar {
+    display: flex;
+    flex-flow: row wrap;
+    height: 100px;
+    background: #023d6d60;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+}
+
+.logo {
+
+    flex: 20%;
+    margin-left: 10%;
+    /* border: 1px solid red; */
+    text-align: left;
+
+}
+
+.logo h1 {
+
+    font-family: "Bebas Neue", sans-serif;
+    color: #0062ff;
+    font-size: 34px;
+}
+
+.menu {
+
+    flex: 70%;
+    /* border: 1px solid green; */
+    text-align: right;
+    padding: 20px;
+}
+
+.menu a {
+    color: #0062ff;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 20px 16px;
+
+}
+
+.menu a:hover {
+
+    color: #7bff29;
+    border-top: 4px solid #400bed;
+
+}
+
+#botao {
+    background: #6ffd55;
+    padding: 10px 25px;
+    border-radius: 10px;
+    margin-right: 10%;
+    margin-left: 5%;
+}
+
+#botao:hover {
+    border: none;
+    background: #d00202;
+}
+
+.header {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    background: rgb(255, 255, 255);
+    padding-top:100px;
+}
+
+.headline {
+    margin-left: 10%;
+    flex: 40%;
+    /* border: 1px solid black; */
+}
+
+.headline h2 {
+
+    font-weight: 900;
+    font-size: 20px;
+    color: #0062ff;
+    padding: 0;
+    margin: 0;
+}
+
+.headline p {
+
+    color: rgb(0, 0, 0);
+    text-align: left;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: green;
+    padding: 20px;
+    color: white;
+    text-transform: uppercase;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.contact-btn:hover {
+    background: #d00202;
+    color: #ffffff;
+}
+
+.img-headline {
+
+    margin-right: 10%;
+    margin-top: 5%;
+    flex: 40%;
+    /* border: 1px solid deeppink; */
+    text-align: center;
+
+
+}
+
+footer {
+    margin-top: 100px;
+    height: 400px;
+    background-image: linear-gradient(180deg, #180F4A, #090422, Black);
+    border-top: 5px solid rgb(21, 255, 0);
+    text-align: center;
+}
+
+.logo-rodape {
+
+    padding: 100px;
+
+
+}
+
+.agencia {
+
+    font-family: "Bebas Neue", sans-serif;
+    color: #ffffff;
+    font-size: 34px;
+}
+
+.whats{
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+
+}
+
+section {
+    display: inline-block;
+    margin-top: 80px;
+    /* border: 1px solid black; */
+    margin-left: 5%;
+    margin-right: 5px;
+    padding: 5%;
+    text-align: center;
+}
+
+section h2 {
+    width: 100%;
+    font-size: 50px;
+    margin: 0%;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: bold;
+    color: #180F4A;
+}
+
+.servicos {
+    display: inline-block;
+    margin-top: 5%;
+
+}
+
+.card {
+    display: inline-block;
+    width: 30%;
+    padding: 20px;
+    margin: 1%;
+    border: 1px solid green;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.texto-oculto {
+    display: none;
+}
+
+.card:hover {
+    background: green;
+    color: white;
+    padding: 40px;
+
+}
+
+.card:hover img {
+    display: none;
+}
+
+.card:hover .card-text {
+    display: none;
+}
+
+.card:hover .texto-oculto {
+    display: block;
+}
+
